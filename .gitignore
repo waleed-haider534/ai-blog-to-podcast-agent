@@ -1,0 +1,6 @@
+﻿.venv/
+.env
+.lock
+CACHEDIR.TAG
+__pycache__/
+*.pyc
